@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Output files (generated at runtime)
+output/blogs.json
+output/youtube.json
+output/pubmed.json
+output/scraped_data.json
+output/enriched_data.json
+output/dashboard.html
+
+# Keep the output folder itself
+!output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
